@@ -1,0 +1,5 @@
+[Plugins]
+baloosearchEnabled=true
+
+[Plugins][Favorites]
+plugins=krunner_webshortcuts,krunner_sessions,krunner_powerdevil,krunner_services,krunner_systemsettings

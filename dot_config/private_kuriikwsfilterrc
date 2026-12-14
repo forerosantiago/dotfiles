@@ -1,0 +1,6 @@
+[General]
+DefaultWebShortcut=google
+EnableWebShortcuts=true
+KeywordDelimiter=\s
+PreferredWebShortcuts=wikipedia,yahoo,youtube,google,wikit
+UsePreferredWebShortcutsOnly=false
